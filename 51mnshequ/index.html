@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51mn社区网页版_在线入口与功能指南_51mn社区网页版使用说明</title>
+<meta name="description" content="51mn社区网页版官方介绍，涵盖网页版入口、核心功能、内容分区、使用指引与常见问题，帮助用户快速了解并顺畅使用51mn社区网页版。">
+<meta name="keywords" content="51mn社区网页版,51mn社区,社区网页版入口,在线社区,网页版功能">
+<meta property="og:title" content="51mn社区网页版_在线入口与功能指南">
+<meta property="og:description" content="51mn社区网页版功能分区、使用说明与常见问题一站式了解。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-dark:#1d3fae;
+  --brand-soft:#e8eefc;
+  --accent:#ff7a45;
+  --ink:#1c2230;
+  --ink-2:#4a5568;
+  --ink-3:#7b8598;
+  --line:#e2e7f0;
+  --bg:#f7f9fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,47,94,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.35;font-weight:700}
+p{margin:0 0 1em}
+.container{width:min(1180px,92%);margin-inline:auto}
+
+/* 顶部提示条 */
+.topbar{background:var(--brand-dark);color:#dde5ff;font-size:.86rem;padding:.45rem 0;text-align:center}
+.topbar strong{color:#fff}
+
+/* 页头 */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-size:1.18rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800}
+nav.main-nav ul{display:flex;gap:1.2rem;align-items:center}
+nav.main-nav a{color:var(--ink-2);font-size:.94rem;font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;outline:none}
+nav.main-nav a.active{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:10px;cursor:pointer;
+  font-size:.9rem;font-weight:600;padding:.5rem 1rem;transition:.2s;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-dark);text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(47,91,234,.35);outline-offset:2px}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft)}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--ink-2);border-radius:2px;transition:.2s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 480px at 85% -10%,rgba(255,122,69,.16),transparent 60%),
+    radial-gradient(900px 520px at 0% 0%,rgba(47,91,234,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,#f2f6ff);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-size:.8rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.6rem);letter-spacing:-.5px}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-badge{
+  position:absolute;bottom:-16px;left:-12px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:.55rem;
+}
+.dot{width:9px;height:9px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 3px rgba(47,191,113,.18)}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem)}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1px;margin-bottom:.5rem}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip:focus-visible{outline:3px solid rgba(47,91,234,.3);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;margin-left:auto;min-width:220px;flex:1 1 220px;max-width:320px}
+.search-box input{
+  width:100%;padding:.5rem .9rem .5rem 2.1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.88rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,91,234,.14)}
+.search-box::before{content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:1rem}
+.filter-empty{display:none;color:var(--ink-3);font-size:.92rem;padding:1rem 0}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cdd9f8}
+.card h3{font-size:1.06rem;margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:.9rem}
+.card .meta{font-size:.8rem;color:var(--ink-3);margin-top:auto}
+.card .icon{
+  width:38px;height:38px;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.05rem;margin-bottom:.8rem;
+}
+.card-tag{display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.15rem .55rem;border-radius:6px;margin-bottom:.6rem;align-self:flex-start}
+
+/* 图文区 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.feature img{border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.feature-list li{position:relative;padding-left:1.6rem;margin-bottom:.9rem;color:var(--ink-2)}
+.feature-list li strong{color:var(--ink)}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* 步骤 */
+.steps{counter-reset:step;display:grid;gap:1.1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:9px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.step h3{font-size:1rem;margin:.6rem 0 .4rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 资讯列表 */
+.news-list li{
+  display:flex;gap:1rem;padding:1rem 0;border-bottom:1px dashed var(--line);
+  align-items:flex-start;
+}
+.news-list li:last-child{border-bottom:none}
+.news-date{flex:0 0 84px;font-size:.82rem;color:var(--ink-3);font-weight:600;padding-top:.15rem}
+.news-body h3{font-size:.98rem;margin-bottom:.25rem}
+.news-body p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* 互动卡 */
+.react-row{display:flex;align-items:center;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.react-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.react-btn:hover{border-color:var(--brand);color:var(--brand)}
+.react-btn:focus-visible{outline:3px solid rgba(47,91,234,.3);outline-offset:2px}
+.react-btn.liked{background:#ffece6;border-color:#ffb591;color:#d0491a}
+.react-btn.saved{background:var(--brand-soft);border-color:#b9cbf7;color:var(--brand-dark)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid rgba(47,91,234,.3);outline-offset:-3px}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 16px 40px rgba(29,63,174,.28);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{color:#d6e0ff;max-width:42em;margin-inline:auto}
+.cta .btn{background:#fff;color:var(--brand-dark);margin-top:.6rem}
+.cta .btn:hover{background:var(--brand-soft)}
+
+/* 页脚 */
+footer.site-footer{background:#141a2b;color:#a9b4cc;padding:2.8rem 0 1.6rem;margin-top:1rem}
+footer.site-footer a{color:#c8d2ea}
+footer.site-footer a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:2rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.footer-grid li{margin-bottom:.5rem;font-size:.88rem}
+.footer-brand p{font-size:.88rem;max-width:26em}
+.footer-bottom{border-top:1px solid #263049;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 8px 20px rgba(47,91,234,.35);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:focus-visible{outline:3px solid rgba(47,91,234,.4);outline-offset:3px}
+
+/* Toast & 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,14px);
+  background:#1c2230;color:#fff;font-size:.88rem;padding:.6rem 1.1rem;border-radius:999px;
+  opacity:0;visibility:hidden;transition:.25s;z-index:70;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,24,40,.55);display:none;z-index:80;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal h3{font-size:1.1rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .feature{grid-template-columns:1fr}
+  .feature img{order:-1}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .menu-toggle{display:flex}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 5%;box-shadow:0 12px 24px rgba(31,47,94,.1);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;align-items:flex-start;gap:.2rem}
+  nav.main-nav a{display:block;width:100%;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .nav-actions .btn{display:none}
+  .grid-3,.grid-2,.grid-4,.steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;max-width:none;flex:1 1 100%}
+  .filter-bar{gap:.5rem}
+  .hero{padding:2.2rem 0 2.6rem}
+  .hero-badge{position:static;margin-top:1rem;display:inline-flex}
+  .footer-grid{grid-template-columns:1fr}
+  .news-list li{flex-direction:column;gap:.2rem}
+  .news-date{flex:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">51mn社区网页版 · <strong>网页端直接访问</strong>，无需额外组件，随时了解社区动态与功能更新</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#home" aria-label="51mn社区网页版 首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51mn社区网页版</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#channels">内容分区</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#guide">快速上手</a>
+      <a class="btn" href="#cta">立即了解</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">面向网页用户的社区平台</span>
+        <h1>51mn社区网页版</h1>
+        <p class="lead">51mn社区网页版将社区交流、内容浏览与个人空间集中在浏览器内完成。打开网页即可进入，界面简洁、分区清晰，适合日常浏览、参与讨论与整理收藏。无论使用电脑还是手机，都能获得一致的阅读与操作体验。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#channels">浏览内容分区</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>大内容分区</span></div>
+          <div><strong>3</strong><span>步完成基础设置</span></div>
+          <div><strong>24h</strong><span>网页端持续可访问</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=70" alt="51mn社区网页版在桌面浏览器中展示内容分区与讨论列表" width="1000" height="667" loading="eager">
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span>网页端运行状态良好</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心功能 -->
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">CORE FEATURES</span>
+        <h2>51mn社区网页版的核心功能布局</h2>
+        <p>网页版在保持轻量的同时，把用户最常使用的操作放在第一层，减少跳转层级，让内容发现、互动与整理都更顺手。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>分区清晰的内容导航</h3>
+          <p>首页、内容分区、个人空间与设置入口一目了然，51mn社区网页版用统一的导航结构承载不同主题，用户可以在几秒内找到目标板块。</p>
+          <span class="meta">导航 · 结构化浏览</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>轻量发帖与回复</h3>
+          <p>编辑框支持基础排版与图片插入，发布流程精简，回复区按时间线展开。网页版让讨论保持连贯，适合在电脑前集中处理内容。</p>
+          <span class="meta">发帖 · 讨论</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">★</div>
+          <h3>收藏与个人整理</h3>
+          <p>遇到值得回看的帖子可以一键收藏，个人空间会按主题归类，方便后续查找。收藏状态在页面内即时反馈，减少误操作。</p>
+          <span class="meta">收藏 · 个人空间</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚑</div>
+          <h3>内容筛选与检索</h3>
+          <p>通过标签与关键词组合筛选，快速缩小内容范围。51mn社区网页版的检索结果按相关性排列，支持在分区内二次过滤。</p>
+          <span class="meta">检索 · 过滤</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">☁</div>
+          <h3>跨设备同步体验</h3>
+          <p>网页端与移动端共享同一套账号体系，收藏、浏览记录与个人资料保持一致。切换设备后无需重新熟悉界面布局。</p>
+          <span class="meta">同步 · 多端一致</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⛨</div>
+          <h3>内容安全与秩序维护</h3>
+          <p>社区设有举报与审核机制，鼓励理性表达。51mn社区网页版对违规内容进行分级处理，并在页面内提供清晰的反馈入口。</p>
+          <span class="meta">安全 · 社区秩序</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容分区 -->
+  <section id="channels" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">CONTENT CHANNELS</span>
+        <h2>内容分区与标签筛选</h2>
+        <p>51mn社区网页版围绕主题划分内容分区，每个分区内可继续按标签筛选。点击标签或输入关键词，页面会即时显示匹配结果。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="tech">技术交流</button>
+        <button class="chip" data-tag="life">生活分享</button>
+        <button class="chip" data-tag="study">学习互助</button>
+        <button class="chip" data-tag="photo">影像记录</button>
+        <div class="search-box">
+          <input type="search" id="keywordFilter" placeholder="输入关键词筛选内容" aria-label="输入关键词筛选内容">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="channelGrid">
+        <article class="card" data-tag="tech">
+          <span class="card-tag">技术交流</span>
+          <h3>工具效率与网页体验</h3>
+          <p>讨论浏览器扩展、网页加载优化与日常效率工具。分区鼓励分享实际使用场景，51mn社区网页版的用户常在这里交流真实经验。</p>
+          <span class="meta">本周更新 · 活跃讨论</span>
+        </article>
+        <article class="card" data-tag="life">
+          <span class="card-tag">生活分享</span>
+          <h3>城市生活与日常记录</h3>
+          <p>从通勤路线到周末去处，记录真实的生活片段。帖子支持图文混排，适合保存那些值得回味的日常瞬间。</p>
+          <span class="meta">本周更新 · 图文丰富</span>
+        </article>
+        <article class="card" data-tag="study">
+          <span class="card-tag">学习互助</span>
+          <h3>学习计划与答疑互助</h3>
+          <p>分享学习节奏、整理方法和答疑经验。分区内以问答和打卡为主，帮助参与者保持稳定的学习状态。</p>
+          <span class="meta">本周更新 · 问答活跃</span>
+        </article>
+        <article class="card" data-tag="photo">
+          <span class="card-tag">影像记录</span>
+          <h3>影像与拍摄心得</h3>
+          <p>交流构图思路、光线观察与后期整理。图片在网页端自适应显示，缩略图与详情页保持一致的阅读节奏。</p>
+          <span class="meta">本周更新 · 作品分享</span>
+        </article>
+        <article class="card" data-tag="tech">
+          <span class="card-tag">技术交流</span>
+          <h3>前端实践与页面优化</h3>
+          <p>围绕响应式布局、无障碍访问与性能优化展开讨论，适合希望在网页开发上持续精进的参与者。</p>
+          <span class="meta">本周更新 · 深度长帖</span>
+        </article>
+        <article class="card" data-tag="life">
+          <span class="card-tag">生活分享</span>
+          <h3>轻运动与作息管理</h3>
+          <p>交流日常运动安排与作息调整的心得，鼓励小目标、可持续的记录方式，形成互相陪伴的社区氛围。</p>
+          <span class="meta">本周更新 · 打卡记录</span>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有匹配的内容，请更换关键词或选择其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 使用指引 -->
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">GETTING STARTED</span>
+        <h2>四步上手 51mn社区网页版</h2>
+        <p>从打开网页到参与讨论，只需完成少量基础设置。以下步骤按常见使用顺序排列，适合首次访问的用户参考。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>打开网页端</h3>
+          <p>在浏览器地址栏访问 51mn社区网页版入口，主页会加载推荐内容与分区导航，无需安装额外组件。</p>
+        </div>
+        <div class="step">
+          <h3>完善基础资料</h3>
+          <p>设置昵称、头像与兴趣标签。兴趣标签会影响首页推荐结构，便于更快进入熟悉的讨论区域。</p>
+        </div>
+        <div class="step">
+          <h3>浏览与筛选</h3>
+          <p>使用分区导航与标签筛选定位内容，收藏感兴趣的帖子，形成自己的阅读清单。</p>
+        </div>
+        <div class="step">
+          <h3>参与讨论</h3>
+          <p>在帖子下方回复或发起新话题，遵守社区规则，理性表达，共同维护良好的讨论氛围。</p>
+        </div>
+      </div>
+
+      <div class="feature" style="margin-top:2.6rem">
+        <div>
+          <span class="tag">EXPERIENCE</span>
+          <h2 style="font-size:clamp(1.3rem,2.2vw,1.7rem)">网页版体验中的细节设计</h2>
+          <ul class="feature-list">
+            <li><strong>首屏信息密度适中：</strong>优先展示推荐内容与分区入口，避免大量元素堆叠影响加载速度。</li>
+            <li><strong>交互反馈明确：</strong>点赞、收藏、复制链接等操作都会给出即时状态变化，用户能确认操作结果。</li>
+            <li><strong>响应式布局：</strong>页面宽度随屏幕自适应，手机端导航可折叠，图片不会溢出容器。</li>
+            <li><strong>键盘与焦点友好：</strong>按钮与链接具备清晰的焦点样式，便于键盘用户操作。</li>
+          </ul>
+          <p style="color:var(--ink-2)">这些细节共同构成 51mn社区网页版的日常体验基础，也让不同设备上的使用方式保持连贯。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" alt="用户在网页端使用51mn社区网页版浏览讨论内容与回复帖子" width="1000" height="667" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区动态 -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">COMMUNITY NEWS</span>
+        <h2>51mn社区网页版近期动态</h2>
+        <p>功能更新、活动安排与社区公告会集中发布在此。以下内容按时间倒序排列，便于快速掌握近期变化。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <span class="news-date">2026-12-02</span>
+          <div class="news-body">
+            <h3>网页端标签筛选逻辑优化</h3>
+            <p>51mn社区网页版更新标签筛选交互，多个标签组合时结果按匹配度排序，筛选结果数量即时显示，减少重复查找。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">2026-11-26</span>
+          <div class="news-body">
+            <h3>移动端导航折叠体验调整</h3>
+            <p>手机端导航改为折叠式菜单，展开与收起动效更平顺；页内锚点跳转后会主动收起菜单，避免遮挡阅读内容。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">2026-11-18</span>
+          <div class="news-body">
+            <h3>收藏夹支持按分区归类</h3>
+            <p>收藏内容可在个人空间内按分区查看，并支持按添加时间排序。网页端收藏按钮的状态反馈同步优化。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">2026-11-09</span>
+          <div class="news-body">
+            <h3>图片加载与排版细节升级</h3>
+            <p>讨论帖中的图片统一采用自适应容器，正文与图片间距更规整；首屏关键图片优先加载，提升阅读连贯性。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">2026-10-30</span>
+          <div class="news-body">
+            <h3>社区规则说明页面完善</h3>
+            <p>补充举报反馈流程与审核处理说明，帮助参与者更清楚内容规范的边界，共同维护讨论质量。</p>
+          </div>
+        </li>
+      </ul>
+
+      <!-- 互动示例 -->
+      <div class="grid grid-2" style="margin-top:2rem">
+        <article class="card" id="postA">
+          <span class="card-tag">编辑推荐</span>
+          <h3>为什么网页版更适合整理长讨论</h3>
+          <p>在较大屏幕上，51mn社区网页版可以同时呈现正文、回复与相关推荐，长讨论的脉络更清晰，适合做笔记式阅读与收藏整理。</p>
+          <div class="react-row">
+            <button class="react-btn" data-like="postA" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span class="count">128</span></button>
+            <button class="react-btn" data-save="postA" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="react-btn" data-copy="postA">⧉ 复制链接</button>
+            <button class="react-btn" data-share="postA">➤ 分享</button>
+          </div>
+        </article>
+        <article class="card" id="postB">
+          <span class="card-tag">经验分享</span>
+          <h3>把常用分区固定到收藏夹的方法</h3>
+          <p>将高频访问的分区加入收藏夹，再配合标签筛选，可以明显缩短找内容的时间。网页端支持收藏状态即时切换，便于反复使用。</p>
+          <div class="react-row">
+            <button class="react-btn" data-like="postB" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span class="count">96</span></button>
+            <button class="react-btn" data-save="postB" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="react-btn" data-copy="postB">⧉ 复制链接</button>
+            <button class="react-btn" data-share="postB">➤ 分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>51mn社区网页版常见问题</h2>
+        <p>整理自日常使用中的高频疑问，点击问题可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">51mn社区网页版需要下载安装吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">不需要。51mn社区网页版在浏览器中直接运行，打开网页即可浏览内容与参与讨论，个人资料与收藏记录随账号同步。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机浏览器上使用体验如何？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">页面采用响应式布局，导航在移动端折叠为菜单，图片自适应宽度，正文行距与字号针对小屏做了调整，阅读和操作都较为顺畅。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速筛选想看的内容？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">在内容分区处选择标签，或在筛选框中输入关键词。51mn社区网页版会即时显示匹配结果，标签与关键词可以组合使用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的内容在哪里查看？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">收藏后会保存在个人空间中，可按分区与时间查看。收藏按钮的星标状态会即时切换，便于确认结果。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现不当内容怎么办？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可使用帖子内的举报入口提交反馈，说明具体问题。审核会依据社区规则处理，并持续完善页面内的反馈提示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网页版和移动端数据是否一致？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">是的。51mn社区网页版与移动端共用账号体系，个人资料、收藏与浏览记录保持同步，切换设备后无需重复设置。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta">
+    <div class="container">
+      <div class="cta">
+        <h2>现在就开始了解 51mn社区网页版</h2>
+        <p>从分区浏览到参与讨论，从收藏整理到内容筛选，51mn社区网页版把日常社区使用中最常用的能力集中在同一个网页里。收藏本页，随时回到这里查看功能更新与使用指引。</p>
+        <a class="btn" href="#home" id="ctaBtn">回到页面顶部</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>51mn社区网页版</h4>
+        <p>51mn社区网页版是一个以网页端为中心的内容社区介绍页面，围绕核心功能、内容分区、使用指引与常见问题进行说明，帮助用户顺畅使用。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#channels">内容分区</a></li>
+          <li><a href="#guide">使用指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#channels">技术交流</a></li>
+          <li><a href="#channels">生活分享</a></li>
+          <li><a href="#channels">学习互助</a></li>
+          <li><a href="#channels">影像记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#cta">功能更新</a></li>
+          <li><a href="#home">页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51mn社区网页版 · 内容仅供参考，使用请遵守社区规则</span>
+      <span>页面更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">链接已准备好，可复制后分享给他人。51mn社区网页版页面会持续更新，请以最新内容为准。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">关闭</button>
+      <button class="btn" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setActive(){
+    var y = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s,i){ if(s.offsetTop <= y){ idx = i; } });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 关键词过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#channelGrid .card'));
+  var keywordInput = document.getElementById('keywordFilter');
+  var empty = document.getElementById('filterEmpty');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = keywordInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.dataset.tag === currentTag;
+      var kwOk = !kw || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    empty.style.display = visible === 0 ? 'block' : 'none';
+    if(kw && visible === 0){
+      showToast('未找到与“' + keywordInput.value.trim() + '”匹配的内容');
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  var kwTimer;
+  keywordInput.addEventListener('input', function(){
+    clearTimeout(kwTimer);
+    kwTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      showToast(saved ? '已加入收藏夹，可在个人空间查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(id){
+    var url = location.origin + location.pathname + '#' + id;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制：' + url);
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){ copyLink(btn.dataset.copy); });
+  });
+
+  /* 分享弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.dataset.share;
+      var url = location.origin + location.pathname + '#' + id;
+      openModal('分享提示', '可将下方链接复制后分享给他人：' + url + '。51mn社区网页版页面内容会持续更新。');
+      copyLink(id);
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ closeModal(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        document.querySelectorAll('.faq-item.open').forEach(function(other){
+          if(other !== item){
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          }
+        });
+      }
+    });
+  });
+
+  /* CTA 回到顶部 */
+  document.getElementById('ctaBtn').addEventListener('click', function(){
+    showToast('已回到页面顶部');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51mn社区网页版",
+  "url": "https://www.51mn-community.example/",
+  "description": "51mn社区网页版官方介绍，涵盖网页版入口、核心功能、内容分区、使用指引与常见问题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51mn社区网页版",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.51mn-community.example/logo.png"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51mn-community.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
