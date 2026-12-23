@@ -1,0 +1,1025 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跳舞直播间在线观看_舞蹈直播平台推荐_在线舞蹈教学频道</title>
+<meta name="description" content="跳舞直播间在线观看平台官方站点，提供舞蹈直播在线观看、舞蹈直播间入口、在线舞蹈教学与舞者专访，每天多场舞蹈直播限时开放。">
+<meta name="keywords" content="跳舞直播间在线观看,舞蹈直播,舞蹈直播间,在线舞蹈教学,舞蹈直播平台">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.dancehub-live.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="跳舞直播间在线观看_舞蹈直播平台推荐_在线舞蹈教学频道">
+<meta property="og:description" content="跳舞直播间在线观看平台官方站点，提供舞蹈直播入口、在线舞蹈教学与舞者专访。">
+<meta property="og:url" content="https://www.dancehub-live.com/">
+<meta name="theme-color" content="#3d3bf3">
+<style>
+:root{
+  --brand:#3d3bf3;
+  --brand-dark:#2a28c9;
+  --brand-soft:#ecebff;
+  --accent:#ff5d7a;
+  --accent-soft:#ffe9ee;
+  --ink:#171a2b;
+  --ink-2:#4a4f68;
+  --ink-3:#7b8099;
+  --line:#e3e6f2;
+  --bg:#f6f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,40,90,.08);
+  --shadow-hover:0 18px 44px rgba(35,40,90,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;height:68px}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.06rem;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:15px;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  margin-left:.6rem;background:var(--accent);color:#fff !important;
+  padding:.55rem 1.05rem;border-radius:999px;font-weight:600;font-size:.9rem;
+  box-shadow:0 6px 16px rgba(255,93,122,.32);
+}
+.nav-cta:hover{background:#e94a68;color:#fff !important}
+.burger{
+  display:none;margin-left:auto;width:42px;height:42px;border-radius:11px;
+  border:1px solid var(--line);align-items:center;justify-content:center;
+  background:#fff;
+}
+.burger span{display:block;width:19px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:19px;height:2px;background:var(--ink);
+  transition:transform .25s;
+}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,93,122,.16),transparent 62%),
+    radial-gradient(760px 460px at 6% 8%,rgba(61,59,243,.15),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#f2f3ff 100%);
+  padding:clamp(2.6rem,6vw,4.8rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:var(--shadow);
+}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#16c47f;box-shadow:0 0 0 4px rgba(22,196,127,.18);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 3px rgba(22,196,127,.22)}50%{box-shadow:0 0 0 8px rgba(22,196,127,0)}}
+h1{
+  font-size:clamp(1.9rem,3.6vw,3rem);
+  line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;
+  background:linear-gradient(90deg,rgba(61,59,243,.22),rgba(255,93,122,.22));border-radius:3px;z-index:-1;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:56ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 26px rgba(61,59,243,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);border-top:1px solid var(--line);padding-top:1.2rem}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.83rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-hover);aspect-ratio:4/3;object-fit:cover}
+.live-badge{
+  position:absolute;left:1rem;top:1rem;background:rgba(23,26,43,.82);color:#fff;
+  padding:.32rem .75rem;border-radius:8px;font-size:.8rem;display:flex;align-items:center;gap:.4rem;
+  backdrop-filter:blur(6px);
+}
+.live-badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 1.5s infinite}
+.float-card{
+  position:absolute;right:-.6rem;bottom:-1.1rem;background:#fff;border-radius:14px;
+  padding:.8rem 1rem;box-shadow:var(--shadow-hover);display:flex;gap:.7rem;align-items:center;
+  max-width:250px;
+}
+.float-card .av{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.float-card b{display:block;font-size:.88rem}
+.float-card small{color:var(--ink-3);font-size:.78rem}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+.sec-head{max-width:70ch;margin-bottom:2rem}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.55rem;
+}
+h2{font-size:clamp(1.4rem,2.4vw,2rem);margin:.1rem 0 .7rem;line-height:1.35;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:0 0 .5rem;line-height:1.45}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ---------- filter bar ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.86rem;color:var(--ink-2);transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{margin-left:auto;position:relative}
+.search-box input{
+  width:min(230px,60vw);padding:.5rem .9rem .5rem 2.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.88rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-52%);
+  color:var(--ink-3);font-size:1rem;
+}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- room cards ---------- */
+.room-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.2rem}
+.room-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.room-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cfd1ff}
+.room-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef0fb}
+.room-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.room-card:hover .room-thumb img{transform:scale(1.06)}
+.room-thumb .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(23,26,43,.8);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:7px;
+}
+.room-thumb .tag.online{background:var(--accent)}
+.room-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.room-body h3{margin:0;font-size:1rem}
+.room-body p{margin:0;color:var(--ink-2);font-size:.87rem;line-height:1.6;flex:1}
+.room-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--ink-3)}
+.room-actions{display:flex;gap:.5rem;align-items:center;margin-top:.2rem}
+.mini-btn{
+  border:1px solid var(--line);border-radius:9px;padding:.34rem .7rem;font-size:.8rem;
+  display:inline-flex;align-items:center;gap:.3rem;color:var(--ink-2);transition:.18s;background:#fff;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#d5304f;font-weight:600}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.mini-btn.enter{margin-left:auto;background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.enter:hover{background:var(--brand-dark);color:#fff}
+
+/* ---------- feature grid ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.8rem;
+}
+.feature:nth-child(2n) .ico{background:var(--accent-soft);color:#d5304f}
+.feature p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* ---------- split / schedule ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow-hover)}
+.split ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.split ul li{display:flex;gap:.6rem;color:var(--ink-2);font-size:.92rem}
+.split ul li::before{
+  content:"✓";flex:0 0 auto;width:1.15rem;height:1.15rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:.72rem;
+  display:grid;place-items:center;margin-top:.35rem;font-weight:700;
+}
+.schedule{display:grid;gap:.7rem;margin-top:1.4rem}
+.slot{
+  display:grid;grid-template-columns:88px 1fr auto;gap:.9rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .95rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.slot:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.slot time{font-weight:700;color:var(--brand-dark);font-size:.9rem}
+.slot .who{font-size:.9rem;color:var(--ink-2)}
+.slot .who b{display:block;color:var(--ink);font-size:.94rem}
+.slot .st{font-size:.78rem;padding:.2rem .6rem;border-radius:999px;background:var(--accent-soft);color:#d5304f;white-space:nowrap}
+.slot .st.soon{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* ---------- news list ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.22s}
+.news:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.news img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-in{padding:1.1rem 1.15rem 1.25rem}
+.news-in .meta{font-size:.78rem;color:var(--ink-3);margin-bottom:.45rem}
+.news-in p{margin:.5rem 0 0;color:var(--ink-2);font-size:.88rem}
+
+/* ---------- hot list ---------- */
+.hot-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.hot{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.1rem;transition:.2s;
+}
+.hot:hover{box-shadow:var(--shadow);transform:translateX(3px)}
+.hot .n{font-size:.76rem;font-weight:800;color:var(--brand);letter-spacing:.1em}
+.hot h3{font-size:.98rem;margin:.3rem 0 .35rem}
+.hot p{margin:0;font-size:.86rem;color:var(--ink-2)}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s}
+.qa.open{border-color:var(--brand)}
+.qa button{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1rem 1.15rem;text-align:left;font-weight:600;font-size:.96rem;
+}
+.qa button .plus{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:1rem;transition:transform .25s;
+}
+.qa.open button .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.qa .panel{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.qa .panel p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.9rem}
+
+/* ---------- comments ---------- */
+.comments{display:grid;gap:.9rem;margin-top:1.4rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;
+  display:flex;gap:.85rem;
+}
+.comment img{width:40px;height:40px;border-radius:50%;flex:0 0 auto;object-fit:cover}
+.comment b{font-size:.9rem}
+.comment .time{font-size:.76rem;color:var(--ink-3);margin-left:.5rem}
+.comment p{margin:.25rem 0 0;font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- toast & reveal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:rgba(23,26,43,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- footer ---------- */
+.site-footer{background:#141731;color:#b9bdd6;padding:clamp(2.4rem,5vw,3.6rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1.4rem,4vw,3rem)}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;line-height:1.85;margin:0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem}
+.site-footer ul a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8287ab;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(61,59,243,.35);opacity:0;pointer-events:none;transition:.28s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav{
+    position:fixed;inset:68px 0 auto 0;background:#fff;flex-direction:column;align-items:stretch;
+    gap:.25rem;padding:.9rem 5vw 1.3rem;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);transform:translateY(-115%);transition:transform .3s ease;
+  }
+  .nav.open{transform:translateY(0)}
+  .nav a{padding:.7rem .8rem;font-size:.98rem}
+  .nav-cta{margin:.4rem 0 0;text-align:center;justify-content:center}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .float-card{right:0;bottom:-1.6rem;max-width:210px;padding:.65rem .8rem}
+  .slot{grid-template-columns:74px 1fr;gap:.6rem}
+  .slot .st{grid-column:1/-1;justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .room-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="跳舞直播间在线观看 首页">
+      <span class="logo-mark" aria-hidden="true">♪</span>
+      跳舞直播间在线观看
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="站点主导航">
+      <a href="#rooms" class="active">正在直播</a>
+      <a href="#why">平台特色</a>
+      <a href="#schedule">今日排播</a>
+      <a href="#news">舞者动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#rooms" class="nav-cta">进入直播间</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i class="dot"></i>2026 年 12 月 3 日 · 当前 12 个直播间断续开播中</span>
+        <h1>跳舞直播间在线观看，随时进入你的<em>在线舞蹈现场</em></h1>
+        <p class="lead">
+          在跳舞直播间在线观看，你不只是一个观众。这里有爵士、街舞、古典舞、民族舞与当代编舞的全天候直播，
+          每一场都配有实时弹幕互动、动作解说与课后回放，让学习舞蹈、欣赏舞蹈、跟练舞蹈在同一块屏幕里完成。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rooms">立即挑选直播间</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日排播表</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>186</strong><span>在册舞者与教师</span></div>
+          <div><strong>34</strong><span>每周固定直播场次</span></div>
+          <div><strong>4.9</strong><span>观看体验平均评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=80" alt="舞者在跳舞直播间进行线上舞蹈直播的画面" loading="eager">
+        <span class="live-badge"><i></i>直播中</span>
+        <figcaption class="float-card">
+          <img class="av" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80" alt="舞蹈直播间主理人阿棠的头像">
+          <span><b>阿棠老师 · 爵士进阶</b><small>晚 20:00 开播，已预约 3,241 人</small></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== ROOMS ===== -->
+  <section id="rooms" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Live Rooms</span>
+        <h2>正在直播中的舞蹈直播间</h2>
+        <p>按舞种筛选，或直接输入你想看的老师与风格。所有直播间均支持网页端直接观看，无需额外安装软件；点赞与收藏会实时保存在本机。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="chip on" data-cat="all">全部</button>
+        <button class="chip" data-cat="jazz">爵士</button>
+        <button class="chip" data-cat="street">街舞</button>
+        <button class="chip" data-cat="classic">古典民族</button>
+        <button class="chip" data-cat="teach">教学跟练</button>
+        <div class="search-box">
+          <input type="search" id="roomSearch" placeholder="搜索舞者或舞种关键词" aria-label="搜索直播间">
+        </div>
+      </div>
+
+      <div class="room-grid" id="roomGrid">
+
+        <article class="room-card reveal" data-cat="jazz" data-kw="阿棠 爵士 当代 晚间 舞台 律动">
+          <div class="room-thumb">
+            <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?auto=format&fit=crop&w=800&q=80" alt="爵士舞者在跳舞直播间中表演的动作瞬间">
+            <span class="tag online">直播中</span>
+          </div>
+          <div class="room-body">
+            <h3>阿棠 · 爵士舞律动现场</h3>
+            <p>以爵士基础律动为核心，前半场拆解动作重心，后半场连段跟跳，适合想在家练出线条感的观众。</p>
+            <div class="room-meta"><span>观看 8,142</span><span>20:00–22:00</span></div>
+            <div class="room-actions">
+              <button class="mini-btn like" aria-label="为这个直播间点赞">♡ <span class="num">1284</span></button>
+              <button class="mini-btn save" aria-label="收藏这个直播间">☆ 收藏</button>
+              <button class="mini-btn enter">进入观看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-cat="street" data-kw="街舞 嘻哈 编舞 场地 freestyle 斗舞">
+          <div class="room-thumb">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=80" alt="街舞舞者在室内场地进行舞蹈直播的画面">
+            <span class="tag online">直播中</span>
+          </div>
+          <div class="room-body">
+            <h3>MOLI · 街舞 Freestyle 开放场</h3>
+            <p>开放麦式的自由编排直播，舞者轮流上场即兴，观众可以用弹幕点歌名与动作主题。</p>
+            <div class="room-meta"><span>观看 6,530</span><span>19:30–21:30</span></div>
+            <div class="room-actions">
+              <button class="mini-btn like" aria-label="为这个直播间点赞">♡ <span class="num">962</span></button>
+              <button class="mini-btn save" aria-label="收藏这个直播间">☆ 收藏</button>
+              <button class="mini-btn enter">进入观看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-cat="classic" data-kw="古典舞 民族舞 水袖 身韵 仪态">
+          <div class="room-thumb">
+            <img src="https://images.unsplash.com/photo-1545224144-bbddeb7d5a6c?auto=format&fit=crop&w=800&q=80" alt="古典舞舞者身着长裙在线直播舞蹈的身姿">
+            <span class="tag">常驻栏目</span>
+          </div>
+          <div class="room-body">
+            <h3>若溪 · 古典舞身韵讲堂</h3>
+            <p>从提沉冲靠到水袖开合，逐节示范并讲解呼吸与眼神，直播结束后同步开放动作结构图。</p>
+            <div class="room-meta"><span>观看 4,905</span><span>20:30–22:15</span></div>
+            <div class="room-actions">
+              <button class="mini-btn like" aria-label="为这个直播间点赞">♡ <span class="num">741</span></button>
+              <button class="mini-btn save" aria-label="收藏这个直播间">☆ 收藏</button>
+              <button class="mini-btn enter">进入观看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-cat="teach" data-kw="教学 跟练 基础 零基础 分解 打卡">
+          <div class="room-thumb">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="在线舞蹈教学直播中教师带练基础动作的镜头">
+            <span class="tag online">直播中</span>
+          </div>
+          <div class="room-body">
+            <h3>小满 · 零基础跟练打卡</h3>
+            <p>四十分钟慢速分解加二十分钟连跳，节奏对新手友好，屏幕下方同步显示节拍计数。</p>
+            <div class="room-meta"><span>观看 11,208</span><span>18:00–19:00</span></div>
+            <div class="room-actions">
+              <button class="mini-btn like" aria-label="为这个直播间点赞">♡ <span class="num">2103</span></button>
+              <button class="mini-btn save" aria-label="收藏这个直播间">☆ 收藏</button>
+              <button class="mini-btn enter">进入观看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-cat="jazz" data-kw="现代舞 当代编舞 情绪 舞台 作品">
+          <div class="room-thumb">
+            <img src="https://images.unsplash.com/photo-1516575150278-77136aed6920?auto=format&fit=crop&w=800&q=80" alt="现代舞者在黑幕背景前进行舞蹈直播的剪影">
+            <span class="tag">即将开始</span>
+          </div>
+          <div class="room-body">
+            <h3>沈砚 · 当代编舞作品场</h3>
+            <p>以完整作品为单位播出，每支舞后留出十分钟复盘，讲解编舞动机与情绪转折的处理方式。</p>
+            <div class="room-meta"><span>预约 2,740</span><span>21:00–22:30</span></div>
+            <div class="room-actions">
+              <button class="mini-btn like" aria-label="为这个直播间点赞">♡ <span class="num">508</span></button>
+              <button class="mini-btn save" aria-label="收藏这个直播间">☆ 收藏</button>
+              <button class="mini-btn enter">进入观看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card reveal" data-cat="street" data-kw="HIPHOP 舞室 组合 记动作 练习">
+          <div class="room-thumb">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=80" alt="街舞舞团在跳舞直播间里进行组合动作示范">
+            <span class="tag online">直播中</span>
+          </div>
+          <div class="room-body">
+            <h3>舞室 27 · HipHop 组合场</h3>
+            <p>多人同屏示范正反方向，左屏慢放、右屏原速，方便自行选择跟随节奏。</p>
+            <div class="room-meta"><span>观看 5,417</span><span>20:00–21:00</span></div>
+            <div class="room-actions">
+              <button class="mini-btn like" aria-label="为这个直播间点赞">♡ <span class="num">836</span></button>
+              <button class="mini-btn save" aria-label="收藏这个直播间">☆ 收藏</button>
+              <button class="mini-btn enter">进入观看</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的直播间，换个关键词试试，例如“爵士”“古典”或老师名字。</p>
+    </div>
+  </section>
+
+  <!-- ===== WHY ===== -->
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Why Us</span>
+        <h2>为什么选择我们作为你的舞蹈直播观看入口</h2>
+        <p>跳舞直播间在线观看的体验，取决于画面是否稳定、互动是否顺畅、内容是否值得反复看。我们把这三件事拆成了具体可感知的服务。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature reveal">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>低延迟直播通道</h3>
+          <p>自适应码率切换，弱网环境自动降档，保证跳舞直播间在线观看时动作不卡顿、不丢帧，跟练节奏更准确。</p>
+        </div>
+        <div class="feature reveal">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>多机位自由切换</h3>
+          <p>正面全身、细节脚步、镜面反射三个机位同步推流，观众可以按自己的学习阶段选择最需要的视角。</p>
+        </div>
+        <div class="feature reveal">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>动作分解与回放</h3>
+          <p>每场直播结束后自动生成分段时间轴，标注讲解、示范、连跳三个段落，复习时可以直接跳到关键位置。</p>
+        </div>
+        <div class="feature reveal">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>舞者档案透明</h3>
+          <p>每位舞者都有独立主页，包含擅长舞种、教学经历与往期直播记录，进直播间前就能判断是否合口味。</p>
+        </div>
+        <div class="feature reveal">
+          <div class="ico" aria-hidden="true">✉</div>
+          <h3>弹幕与点评互动</h3>
+          <p>支持提问上墙、动作投票和实时点评，观众的意见会直接影响主播下一段的示范节奏与重复次数。</p>
+        </div>
+        <div class="feature reveal">
+          <div class="ico" aria-hidden="true">★</div>
+          <h3>收藏与追更提醒</h3>
+          <p>一键收藏常看的舞蹈直播间，开播前十五分钟推送提醒，不错过任何一次连麦跟跳的机会。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPLIT / SCHEDULE ===== -->
+  <section id="schedule" class="alt">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="sec-tag">Daily Schedule</span>
+        <h2>今日排播：一天之内看完不同舞种</h2>
+        <p>平台按时段编排内容，从傍晚的基础跟练到深夜的编舞专场，无论你何时打开网页，都能找到一个正在跳舞的直播间。</p>
+        <ul>
+          <li>傍晚时段以慢速分解为主，适合下班后拉伸与入门跟练。</li>
+          <li>黄金时段安排成熟舞者的完整作品直播，观赏性更强。</li>
+          <li>夜间时段开放自由点歌与连麦，观众可参与动作选择。</li>
+          <li>所有直播均在结束后六小时内开放完整回放，支持倍速。</li>
+        </ul>
+        <div class="schedule" role="list">
+          <div class="slot" role="listitem">
+            <time>18:00</time>
+            <span class="who"><b>小满 · 零基础跟练</b>慢速分解 + 节拍计数</span>
+            <span class="st">进行中</span>
+          </div>
+          <div class="slot" role="listitem">
+            <time>19:30</time>
+            <span class="who"><b>MOLI · 街舞开放场</b>自由编排与斗舞环节</span>
+            <span class="st">进行中</span>
+          </div>
+          <div class="slot" role="listitem">
+            <time>20:00</time>
+            <span class="who"><b>阿棠 · 爵士律动</b>动作拆解 + 连段跟跳</span>
+            <span class="st">进行中</span>
+          </div>
+          <div class="slot" role="listitem">
+            <time>21:00</time>
+            <span class="who"><b>沈砚 · 当代编舞</b>完整作品与复盘讲解</span>
+            <span class="st soon">预约中</span>
+          </div>
+          <div class="slot" role="listitem">
+            <time>22:30</time>
+            <span class="who"><b>若溪 · 古典身韵加场</b>水袖与呼吸训练</span>
+            <span class="st soon">预约中</span>
+          </div>
+        </div>
+      </div>
+      <figure class="reveal" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=1000&q=80" alt="舞蹈直播间舞台灯光下的多名舞者排练场景">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== NEWS ===== -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Dancer Updates</span>
+        <h2>舞者动态与直播资讯</h2>
+        <p>关于舞者、作品与直播排期的近期消息，帮助你决定今天该把时间留给哪一个跳舞直播间在线观看。</p>
+      </div>
+      <div class="news-grid">
+
+        <article class="news reveal">
+          <img src="https://images.unsplash.com/photo-1509824227185-9c5a01ceba0d?auto=format&fit=crop&w=800&q=80" alt="舞蹈直播间中舞者进行爵士舞段排练的照片">
+          <div class="news-in">
+            <div class="meta">2026 年 12 月 3 日 · 排练速递</div>
+            <h3>阿棠爵士进阶专场加开第二场</h3>
+            <p>因预约人数超出预期，原定单场直播调整为连开两场，第二场将加入镜面反射机位，方便观众对照自己的动作。</p>
+          </div>
+        </article>
+
+        <article class="news reveal">
+          <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=800&q=80" alt="现代舞者在舞蹈直播间里完成编舞集合的场景">
+          <div class="news-in">
+            <div class="meta">2026 年 12 月 2 日 · 作品发布</div>
+            <h3>沈砚新作《低潮线》首播安排公布</h3>
+            <p>这支七分钟当代编舞将在本周直播间首播，编舞者本人会在演出后停留二十分钟，逐段解释动作的来历。</p>
+          </div>
+        </article>
+
+        <article class="news reveal">
+          <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=800&q=80" alt="街舞舞者在跳舞直播间进行freestyle表演的照片">
+          <div class="news-in">
+            <div class="meta">2026 年 12 月 1 日 · 栏目调整</div>
+            <h3>街舞开放场新增观众点题环节</h3>
+            <p>观众可在弹幕中提交动作主题词，主播会随机抽取三个词组合成一段即兴，被选中的观众将获得下一场优先提问权。</p>
+          </div>
+        </article>
+
+        <article class="news reveal">
+          <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=80" alt="舞蹈教学直播间里学员跟随教师练习的画面">
+          <div class="news-in">
+            <div class="meta">2026 年 11 月 29 日 · 教学计划</div>
+            <h3>零基础跟练系列完成十二期打卡</h3>
+            <p>系列累计观看超过四十万人次，接下来将把速度档位细分为六档，并增加节拍器视觉提示，降低新手跟跳门槛。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOT LIST ===== -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Popular Now</span>
+        <h2>近期热度较高的直播内容</h2>
+        <p>根据观看时长、弹幕互动与回放次数综合呈现，供你快速锁定值得花时间的跳舞直播间在线观看。</p>
+      </div>
+      <div class="hot-list">
+        <div class="hot reveal">
+          <span class="n">NO.1</span>
+          <h3>慢速分解：一个八拍练熟重心转换</h3>
+          <p>时长短、逻辑清晰，是新观众最常回放的一段内容，也常被用来作为日常热身跟练素材。</p>
+        </div>
+        <div class="hot reveal">
+          <span class="n">NO.2</span>
+          <h3>多人编队直播的同步练习</h3>
+          <p>三机位与多人同屏的组合方式，让队形与走向一眼可辨，适合准备团体表演的观众参考。</p>
+        </div>
+        <div class="hot reveal">
+          <span class="n">NO.3</span>
+          <h3>古典舞眼神与呼吸的细节讲堂</h3>
+          <p>把看似抽象的气质拆成可执行的呼吸节奏，配合水袖动作演示，回看率长期靠前。</p>
+        </div>
+        <div class="hot reveal">
+          <span class="n">NO.4</span>
+          <h3>夜间自由点歌连麦场</h3>
+          <p>观众决定下一段跳什么，主播现场编排，互动密度最高，弹幕常常刷满屏幕。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ + COMMENTS ===== -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于跳舞直播间在线观看的常见问题</h2>
+        <p>观看前常被问到的几个问题，点开即可查看解答。若仍有疑问，可在下方留言区提出，我们会整理进下一次更新。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button aria-expanded="false">观看舞蹈直播需要注册账号吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="panel"><p>基础观看不需要注册，打开网页即可进入任意一场直播。收藏直播间、接收开播提醒与参与连麦点题需要登录账号，登录后这些记录会同步到多台设备。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">移动端观看画质会自动切换吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="panel"><p>会。播放器根据当前网络情况在多个码率之间自适应切换，地铁、电梯等弱网环境下会优先保证流畅度，网络恢复后自动回到高清档位。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">错过的直播还能补看吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="panel"><p>可以。绝大多数直播在结束后六小时内上线回放，并按讲解、示范、连跳分成三段，支持倍速与分段跳转，方便只复习需要的部分。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">可以在直播间里向舞者提问吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="panel"><p>可以，直播期间通过弹幕提交问题，主播会挑选重复率高的内容在上墙区回答。部分教学专场还会单独留出五分钟集中答疑时间。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">哪些设备适合跟练跳舞？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="panel"><p>屏幕越大越容易看清脚步与重心变化，平板和电视投屏体验更完整；手机端也做了竖屏适配，动作要点会自动放大到屏幕中央区域。</p></div>
+        </div>
+      </div>
+
+      <h3 style="margin:2.2rem 0 .6rem">观众留言（<span id="cmtCount">3</span>）</h3>
+      <div class="comments" id="comments">
+        <div class="comment">
+          <img src="https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?auto=format&fit=crop&w=120&q=80" alt="观众林一的头像">
+          <div>
+            <b>林一</b><span class="time">12 小时前</span>
+            <p>阿棠老师的扭胯分解讲得特别细，跟着练了三天，重心稳了不少，回放里的画面也清晰。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=80" alt="观众苏晚的头像">
+          <div>
+            <b>苏晚</b><span class="time">昨天</span>
+            <p>第一次在跳舞直播间在线观看古典舞，水袖那一段真的好看，眼神和呼吸的讲解也很有收获。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="观众何星的头像">
+          <div>
+            <b>何星</b><span class="time">2 天前</span>
+            <p>多人同屏的组合场对排练帮助很大，正面和镜面两个机位来回切，学队形方向不容易弄错。</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.7rem">
+        <button class="btn btn-ghost" id="loadMoreCmt">展开更多留言</button>
+        <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>跳舞直播间在线观看</h4>
+        <p>专注舞蹈直播内容聚合的官方站点，提供爵士、街舞、古典民族舞与在线舞蹈教学的直播入口与回放服务。每天多场直播限时开放，网页端即可直接观看。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#rooms">正在直播的舞蹈直播间</a></li>
+          <li><a href="#why">平台特色与观看方式</a></li>
+          <li><a href="#schedule">今日排播时间表</a></li>
+          <li><a href="#news">舞者动态与直播资讯</a></li>
+          <li><a href="#faq">常见问题与观众留言</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>舞种频道</h4>
+        <ul>
+          <li><a href="#rooms">爵士舞直播在线观看</a></li>
+          <li><a href="#rooms">街舞与嘻哈编舞直播</a></li>
+          <li><a href="#rooms">古典民族舞身韵直播</a></li>
+          <li><a href="#rooms">零基础舞蹈教学跟练</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 跳舞直播间在线观看 · 内容更新至 2026 年 12 月 3 日</span>
+      <span>直播内容由舞者与舞蹈机构提供，观看体验问题欢迎留言反馈</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.dancehub-live.com/#website",
+      "url":"https://www.dancehub-live.com/",
+      "name":"跳舞直播间在线观看",
+      "description":"跳舞直播间在线观看平台官方站点，提供舞蹈直播入口、在线舞蹈教学与舞者专访。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.dancehub-live.com/#org",
+      "name":"跳舞直播间在线观看",
+      "url":"https://www.dancehub-live.com/",
+      "logo":"https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=200&q=80",
+      "foundingDate":"2024-03-01"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.dancehub-live.com/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"观看舞蹈直播需要注册账号吗？","acceptedAnswer":{"@type":"Answer","text":"基础观看不需要注册，打开网页即可进入任意一场直播；收藏与开播提醒需要登录账号。"}},
+        {"@type":"Question","name":"移动端观看画质会自动切换吗？","acceptedAnswer":{"@type":"Answer","text":"播放器会根据网络情况自适应切换码率，弱网优先保证流畅度，恢复后回到高清档位。"}},
+        {"@type":"Question","name":"错过的直播还能补看吗？","acceptedAnswer":{"@type":"Answer","text":"直播结束后六小时内上线回放，并按讲解、示范、连跳分段，支持倍速与跳转。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]:not(.nav-cta)'));
+  var sections = ['rooms','why','schedule','news','faq'].map(function(id){ return document.getElementById(id); });
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+
+    var rev = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); rev.unobserve(e.target); }
+      });
+    }, {threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ rev.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.room-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('roomSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + (card.dataset.kw || '')).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      likeBtn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已为这位舞者点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该舞蹈直播间，开播前将提醒你' : '已取消收藏');
+      return;
+    }
+    var enterBtn = e.target.closest('.enter');
+    if(enterBtn){
+      showToast('正在为你接入直播间信号，请稍候…');
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.qa').forEach(function(qa){
+    var btn = qa.querySelector('button');
+    var panel = qa.querySelector('.panel');
+    btn.addEventListener('click', function(){
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 展开更多留言 */
+  var moreData = [
+    {name:'周舟', img:'https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=120&q=80', time:'3 天前', text:'街舞开放场的点子很有趣，弹幕点题那一段每次都让我笑出声，最后还真跳出来了。'},
+    {name:'叶蓝', img:'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80', time:'4 天前', text:'零基础跟练的节拍提示对新手太友好了，以前总是跟不上，现在能完整跳完一整段。'}
+  ];
+  var loadBtn = document.getElementById('loadMoreCmt');
+  var cmtBox = document.getElementById('comments');
+  var cmtCount = document.getElementById('cmtCount');
+  var loaded = false;
+  loadBtn.addEventListener('click', function(){
+    if(loaded){ showToast('已显示全部留言'); return; }
+    moreData.forEach(function(c){
+      var div = document.createElement('div');
+      div.className = 'comment';
+      div.innerHTML = '<img src="' + c.img + '" alt="观众' + c.name + '的头像"><div><b>' + c.name +
+        '</b><span class="time">' + c.time + '</span><p>' + c.text + '</p></div>';
+      cmtBox.appendChild(div);
+    });
+    cmtCount.textContent = cmtBox.querySelectorAll('.comment').length;
+    loaded = true;
+    loadBtn.textContent = '已显示全部留言';
+    showToast('已加载更多观众留言');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制到剪贴板'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
